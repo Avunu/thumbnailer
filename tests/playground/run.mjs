@@ -12,6 +12,7 @@
 // runs under `nix develop` in CI rather than as a sandboxed `nix build`.
 
 import { execFileSync } from "node:child_process";
+import { createServer } from "node:net";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
@@ -19,7 +20,19 @@ import { runCLI } from "@wp-playground/cli";
 
 const repoRoot = resolve(import.meta.dirname, "..", "..");
 const zipPath = process.env.THUMBNAILER_ZIP ?? join(repoRoot, "result", "thumbnailer.zip");
-const PORT = Number(process.env.PLAYGROUND_PORT ?? 9400);
+// A fixed port collides when two jobs share a runner, so ask the kernel for a free one
+// unless PLAYGROUND_PORT names one.
+function freePort() {
+	return new Promise((resolvePort, reject) => {
+		const probe = createServer();
+		probe.on("error", reject);
+		probe.listen(0, "127.0.0.1", () => {
+			const { port } = probe.address();
+			probe.close(() => resolvePort(port));
+		});
+	});
+}
+const PORT = Number(process.env.PLAYGROUND_PORT) || (await freePort());
 
 // Read the expected version rather than hard-coding it. package.json is the
 // source of truth that flake.nix stamps into the plugin at build time, and
