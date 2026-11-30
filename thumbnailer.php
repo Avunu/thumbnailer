@@ -34,7 +34,7 @@ define('THUMBNAILER_PLUGIN_URL', plugin_dir_url(__FILE__));
 
 // Self-update from GitHub releases. The zip attached to each release bundles
 // both dist/ and vendor/, so end users need neither Node nor Composer.
-$thumbnailerUpdateChecker = \YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker(
+$thumbnailerUpdateChecker = \YahnisElsts\PluginUpdateChecker\v6\PucFactory::buildUpdateChecker(
     'https://github.com/Avunu/thumbnailer/',
     __FILE__,
     'thumbnailer'
