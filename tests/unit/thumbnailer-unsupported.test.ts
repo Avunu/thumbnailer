@@ -14,6 +14,10 @@ const consoleError = vi.spyOn(console, "error").mockImplementation(() => {});
 
 const { thumbnailer } = await import("../../src/thumbnailer");
 
+// The module reports at import time. Vitest 5 clears mock history before each test
+// (clearMocks defaults to true), so take the calls here, before any test runs.
+const reported = [...consoleError.mock.calls];
+
 describe("Thumbnailer without OffscreenCanvas", () => {
 	it("reports no support", () => {
 		expect(thumbnailer.isSupported()).toBe(false);
@@ -26,7 +30,7 @@ describe("Thumbnailer without OffscreenCanvas", () => {
 	});
 
 	it("reports the reason once, on the console", () => {
-		expect(consoleError).toHaveBeenCalledWith(expect.stringContaining("OffscreenCanvas"));
+		expect(reported).toContainEqual([expect.stringContaining("OffscreenCanvas")]);
 	});
 
 	it("rejects createThumbnail rather than hanging", async () => {
