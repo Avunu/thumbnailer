@@ -4,6 +4,17 @@ Maintained by [Release Please](https://github.com/googleapis/release-please) fro
 conventional commits. Entries below 1.0.4 predate the automated release pipeline
 and are reconstructed from git history.
 
+## [1.1.2](https://github.com/Avunu/thumbnailer/compare/thumbnailer-v1.1.1...thumbnailer-v1.1.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump @wp-playground/cli ([#57](https://github.com/Avunu/thumbnailer/issues/57)) ([65d8806](https://github.com/Avunu/thumbnailer/commit/65d88064e0312359f75b4941382a27d6c7e72956))
+* **deps:** bump nixpkgs from `ac6b216` to `5d2b81a` in the nix group ([#55](https://github.com/Avunu/thumbnailer/issues/55)) ([2c2116b](https://github.com/Avunu/thumbnailer/commit/2c2116b328f7b218281c14c1f7e1f385114b8a81))
+* **deps:** bump the composer group across 1 directory with 3 updates ([#44](https://github.com/Avunu/thumbnailer/issues/44)) ([e9a49ee](https://github.com/Avunu/thumbnailer/commit/e9a49ee57b9c69e73b6ce49ca08f0e5c9ea6719f))
+* **deps:** bump the npm group across 1 directory with 9 updates ([#31](https://github.com/Avunu/thumbnailer/issues/31)) ([b439f2e](https://github.com/Avunu/thumbnailer/commit/b439f2ea55639dfdc1b0e8bf1d900b08e383fd42))
+* **playground:** take a free port unless PLAYGROUND_PORT is set ([#56](https://github.com/Avunu/thumbnailer/issues/56)) ([669c49c](https://github.com/Avunu/thumbnailer/commit/669c49c499ff994588988815549df65b020c7d5f))
+
 ## [1.1.1](https://github.com/Avunu/thumbnailer/compare/thumbnailer-v1.1.0...thumbnailer-v1.1.1) (2026-08-18)
 
 
