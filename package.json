@@ -55,7 +55,7 @@
   "devDependencies": {
     "@playwright/test": "1.65.1",
     "@privyid/ghostscript": "0.1.0-alpha.1",
-    "@types/node": "^26.6.7",
+    "@types/node": "^26.6.11",
     "exifreader": "^4.55.1",
     "jsdom": "^31.0.1",
     "oxfmt": "0.80.0",
@@ -63,6 +63,6 @@
     "oxlint-tsgolint": "7.0.2008",
     "rolldown": "^1.3.3",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
