@@ -4,6 +4,25 @@ Maintained by [Release Please](https://github.com/googleapis/release-please) fro
 conventional commits. Entries below 1.0.4 predate the automated release pipeline
 and are reconstructed from git history.
 
+## [1.1.2](https://github.com/Avunu/thumbnailer/compare/thumbnailer-v1.1.1...thumbnailer-v1.1.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump @wp-playground/cli ([#57](https://github.com/Avunu/thumbnailer/issues/57)) ([65d8806](https://github.com/Avunu/thumbnailer/commit/65d88064e0312359f75b4941382a27d6c7e72956))
+* **deps:** bump @wp-playground/cli ([#64](https://github.com/Avunu/thumbnailer/issues/64)) ([c845dae](https://github.com/Avunu/thumbnailer/commit/c845daec7276e5023233a835f8278aec6e65c64f))
+* **deps:** bump nixpkgs ([#60](https://github.com/Avunu/thumbnailer/issues/60)) ([4c46a87](https://github.com/Avunu/thumbnailer/commit/4c46a87f40e60e171dca86df1b539670b4bd7842))
+* **deps:** bump nixpkgs from `ac6b216` to `5d2b81a` in the nix group ([#55](https://github.com/Avunu/thumbnailer/issues/55)) ([2c2116b](https://github.com/Avunu/thumbnailer/commit/2c2116b328f7b218281c14c1f7e1f385114b8a81))
+* **deps:** bump php-stubs/wordpress-stubs ([#66](https://github.com/Avunu/thumbnailer/issues/66)) ([277251a](https://github.com/Avunu/thumbnailer/commit/277251a7cf1ef23881a1e9b37764c65e1195ed14))
+* **deps:** bump phpunit/phpunit ([#59](https://github.com/Avunu/thumbnailer/issues/59)) ([e83dfad](https://github.com/Avunu/thumbnailer/commit/e83dfad812d2e9c00554f047c291e4183459fe0e))
+* **deps:** bump the composer group across 1 directory with 3 updates ([#44](https://github.com/Avunu/thumbnailer/issues/44)) ([e9a49ee](https://github.com/Avunu/thumbnailer/commit/e9a49ee57b9c69e73b6ce49ca08f0e5c9ea6719f))
+* **deps:** bump the npm group across 1 directory with 9 updates ([#31](https://github.com/Avunu/thumbnailer/issues/31)) ([b439f2e](https://github.com/Avunu/thumbnailer/commit/b439f2ea55639dfdc1b0e8bf1d900b08e383fd42))
+* **deps:** bump the npm group with 2 updates ([#62](https://github.com/Avunu/thumbnailer/issues/62)) ([49a7694](https://github.com/Avunu/thumbnailer/commit/49a769416b0ee535383cecca4a61ae58da7cd16e))
+* **deps:** bump the npm group with 3 updates ([#63](https://github.com/Avunu/thumbnailer/issues/63)) ([0dd6a0f](https://github.com/Avunu/thumbnailer/commit/0dd6a0fbf3fb6e0925328490d0f23beddf8de0bf))
+* **deps:** bump the npm group with 3 updates ([#65](https://github.com/Avunu/thumbnailer/issues/65)) ([9ac2d52](https://github.com/Avunu/thumbnailer/commit/9ac2d521d438bc1f8a80785edc3c18a4704989d7))
+* **deps:** bump the npm group with 7 updates ([#61](https://github.com/Avunu/thumbnailer/issues/61)) ([5afb74f](https://github.com/Avunu/thumbnailer/commit/5afb74f41557b36c2c0a9dca3e0b8272710178ef))
+* **playground:** take a free port unless PLAYGROUND_PORT is set ([#56](https://github.com/Avunu/thumbnailer/issues/56)) ([669c49c](https://github.com/Avunu/thumbnailer/commit/669c49c499ff994588988815549df65b020c7d5f))
+
 ## [1.1.1](https://github.com/Avunu/thumbnailer/compare/thumbnailer-v1.1.0...thumbnailer-v1.1.1) (2026-08-18)
 
 
